@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+node_modules/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+.DS_Store

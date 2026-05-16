@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aws-auth
+  namespace: kube-system
+  creationTimestamp: "2026-05-10T07:23:48Z"
+  resourceVersion: "734"
+  uid: 925f27a1-f122-442c-b75d-9c32d980c439
+
+data:
+  mapRoles: |
+    - rolearn: arn:aws:iam::772316781095:role/devops-project-06-node-group-role
+      username: system:node:{{EC2PrivateDNSName}}
+      groups:
+        - system:bootstrappers
+        - system:nodes
+
+    - rolearn: arn:aws:iam::772316781095:role/devops-project-06-jenkins-role
+      username: jenkins
+      groups:
+        - system:masters
